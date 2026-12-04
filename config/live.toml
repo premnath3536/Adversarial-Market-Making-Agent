@@ -1,0 +1,6 @@
+# Settings for the live connector (python -m mm.live, mm.live.make_live_agent).
+# Everything else comes from config/default.toml: the agent ([agent] type), its parameters,
+# the tick size ([instrument] tick_size) and the risk limits ([risk]). See docs/connecting.md.
+
+[live]
+lot_size = 1.0                  # venue quantity per agent lot: sizes in and out are lots x lot_size
